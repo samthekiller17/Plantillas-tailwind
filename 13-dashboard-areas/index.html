@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dashboard-areas</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{
+colors:{bg:'#0F1720',surface:'#1A2535',footer:'#131D2A',accent:'#FFB347',muted:'#94A3B8',error:'#FF6B6B'},
+borderRadius:{card:'20px'},
+backgroundImage:{hero:'radial-gradient(circle at 50% 0,rgb(255 179 71/.25),transparent 60%),repeating-linear-gradient(135deg,transparent 0 40px,rgb(255 255 255/.04) 40px 41px)'},
+keyframes:{slide:{'0%,25%,100%':{transform:'translateX(0)'},'33%,58%':{transform:'translateX(-100%)'},'66%,91%':{transform:'translateX(-200%)'}},marquee:{to:{transform:'translateX(-100%)'}},fadeUp:{from:{opacity:'0',transform:'translateY(24px)'}}},
+animation:{slide:'slide 12s ease-in-out infinite',marquee:'marquee 10s linear infinite','fade-up':'fadeUp .8s ease both'}}}}
+</script>
+</head>
+<body class="min-h-screen bg-bg p-4 text-white">
+<main class="mx-auto max-w-5xl">
+<div class="grid grid-cols-1 gap-4 [grid-template-areas:'top'_'side'_'stats'_'sales'] md:grid-cols-[12rem_minmax(0,1fr)] md:[grid-template-areas:'top_top'_'side_stats'_'side_sales']"><header class="[grid-area:top] rounded-card bg-surface p-5"><h1 class="text-2xl font-bold">Panel</h1></header><nav aria-label="Panel" class="[grid-area:side] rounded-card bg-surface p-5"><a href="#sales" class="block py-3">Ventas</a></nav><section aria-label="Resumen" class="grid gap-4 [grid-area:stats] sm:grid-cols-3"><p class="rounded-card bg-surface p-5">120 usuarios</p><p class="rounded-card bg-surface p-5">$8M ingresos</p><p class="rounded-card bg-surface p-5">45 reservas</p></section><section id="sales" class="overflow-x-auto [grid-area:sales] rounded-card bg-surface p-5"><h2>Ventas</h2><table class="w-full whitespace-nowrap text-left"><tr><th>Cliente</th><th>Plan</th><th>Total</th></tr><tr><td>Laura</td><td>Flexible</td><td>$350.000</td></tr></table></section></div>
+</main>
+</body>
+</html>

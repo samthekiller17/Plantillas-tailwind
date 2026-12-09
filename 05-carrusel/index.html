@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>carrusel</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{
+colors:{bg:'#0F1720',surface:'#1A2535',footer:'#131D2A',accent:'#FFB347',muted:'#94A3B8',error:'#FF6B6B'},
+borderRadius:{card:'20px'},
+backgroundImage:{hero:'radial-gradient(circle at 50% 0,rgb(255 179 71/.25),transparent 60%),repeating-linear-gradient(135deg,transparent 0 40px,rgb(255 255 255/.04) 40px 41px)'},
+keyframes:{slide:{'0%,25%,100%':{transform:'translateX(0)'},'33%,58%':{transform:'translateX(-100%)'},'66%,91%':{transform:'translateX(-200%)'}},marquee:{to:{transform:'translateX(-100%)'}},fadeUp:{from:{opacity:'0',transform:'translateY(24px)'}}},
+animation:{slide:'slide 12s ease-in-out infinite',marquee:'marquee 10s linear infinite','fade-up':'fadeUp .8s ease both'}}}}
+</script>
+</head>
+<body class="min-h-screen bg-bg p-4 text-white">
+<main class="mx-auto max-w-5xl">
+<h1 class="mb-4 text-3xl font-bold">Opiniones</h1><div class="flex snap-x snap-mandatory gap-4 overflow-x-auto lg:grid lg:grid-cols-3"><article id="testimonial-1" class="shrink-0 basis-[85%] snap-start rounded-card bg-surface p-5"><blockquote>“Soy más productiva.”</blockquote></article><article id="testimonial-2" class="shrink-0 basis-[85%] snap-start rounded-card bg-surface p-5"><blockquote>“Crecimos juntos.”</blockquote></article><article id="testimonial-3" class="shrink-0 basis-[85%] snap-start rounded-card bg-surface p-5"><blockquote>“Gran comunidad.”</blockquote></article></div><nav aria-label="Opiniones" class="mt-4 flex justify-center gap-3 lg:hidden"><a href="#testimonial-1" aria-label="Opinión 1" class="grid h-11 w-11 place-items-center rounded-full bg-surface hover:bg-accent">1</a><a href="#testimonial-2" aria-label="Opinión 2" class="grid h-11 w-11 place-items-center rounded-full bg-surface hover:bg-accent">2</a><a href="#testimonial-3" aria-label="Opinión 3" class="grid h-11 w-11 place-items-center rounded-full bg-surface hover:bg-accent">3</a></nav>
+</main>
+</body>
+</html>

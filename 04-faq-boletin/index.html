@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>faq-boletin</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{
+colors:{bg:'#0F1720',surface:'#1A2535',footer:'#131D2A',accent:'#FFB347',muted:'#94A3B8',error:'#FF6B6B'},
+borderRadius:{card:'20px'},
+backgroundImage:{hero:'radial-gradient(circle at 50% 0,rgb(255 179 71/.25),transparent 60%),repeating-linear-gradient(135deg,transparent 0 40px,rgb(255 255 255/.04) 40px 41px)'},
+keyframes:{slide:{'0%,25%,100%':{transform:'translateX(0)'},'33%,58%':{transform:'translateX(-100%)'},'66%,91%':{transform:'translateX(-200%)'}},marquee:{to:{transform:'translateX(-100%)'}},fadeUp:{from:{opacity:'0',transform:'translateY(24px)'}}},
+animation:{slide:'slide 12s ease-in-out infinite',marquee:'marquee 10s linear infinite','fade-up':'fadeUp .8s ease both'}}}}
+</script>
+</head>
+<body class="min-h-screen bg-bg p-4 text-white">
+<main class="mx-auto max-w-5xl">
+<div class="grid gap-10 lg:grid-cols-2"><section><h1 class="text-3xl font-bold">Preguntas frecuentes</h1><details class="group border-b border-surface"><summary class="flex cursor-pointer list-none justify-between py-4">¿Puedo visitar?<span aria-hidden="true" class="text-accent group-open:rotate-45">+</span></summary><p class="pb-4 text-muted">Sí, gratis.</p></details><details class="group border-b border-surface"><summary class="flex cursor-pointer list-none justify-between py-4">¿Puedo cambiar de plan?<span aria-hidden="true" class="text-accent group-open:rotate-45">+</span></summary><p class="pb-4 text-muted">Sí, cada mes.</p></details></section><section><h2 class="text-2xl font-bold">Boletín</h2><form id="news" action="#news" class="mt-6 flex flex-col gap-3 md:flex-row md:flex-wrap">
+<label for="news-email" class="sr-only">Correo</label>
+<input id="news-email" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com" class="peer w-full rounded-full border-2 border-surface bg-bg px-5 py-2.5 md:w-72 [&:user-invalid]:border-error">
+<button type="submit" class="inline-block rounded-full bg-accent px-6 py-3 font-semibold text-bg transition hover:brightness-110 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Suscribirme</button>
+<p class="hidden w-full text-error peer-[:user-invalid]:block">Escribe un correo válido.</p>
+</form></section></div>
+</main>
+</body>
+</html>

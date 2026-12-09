@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>precios-footer</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{
+colors:{bg:'#0F1720',surface:'#1A2535',footer:'#131D2A',accent:'#FFB347',muted:'#94A3B8',error:'#FF6B6B'},
+borderRadius:{card:'20px'},
+backgroundImage:{hero:'radial-gradient(circle at 50% 0,rgb(255 179 71/.25),transparent 60%),repeating-linear-gradient(135deg,transparent 0 40px,rgb(255 255 255/.04) 40px 41px)'},
+keyframes:{slide:{'0%,25%,100%':{transform:'translateX(0)'},'33%,58%':{transform:'translateX(-100%)'},'66%,91%':{transform:'translateX(-200%)'}},marquee:{to:{transform:'translateX(-100%)'}},fadeUp:{from:{opacity:'0',transform:'translateY(24px)'}}},
+animation:{slide:'slide 12s ease-in-out infinite',marquee:'marquee 10s linear infinite','fade-up':'fadeUp .8s ease both'}}}}
+</script>
+</head>
+<body class="min-h-screen bg-bg p-4 text-white">
+<main class="mx-auto max-w-5xl">
+<h1 class="mb-6 text-3xl font-bold">Precios</h1><div class="grid gap-6 lg:grid-cols-3"><article class="flex flex-col gap-4 rounded-card p-6 bg-surface"><h2>Flexible</h2><p class="text-3xl font-bold">$350.000</p><a href="#contacto" class="inline-block rounded-full bg-accent px-6 py-3 font-semibold text-bg transition hover:brightness-110 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white text-center ">Quiero este plan</a></article><article class="flex flex-col gap-4 rounded-card p-6 bg-accent text-bg"><h2>Equipo</h2><p class="text-3xl font-bold">$1.200.000</p><a href="#contacto" class="inline-block rounded-full bg-accent px-6 py-3 font-semibold text-bg transition hover:brightness-110 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white text-center ring-2 ring-bg">Quiero este plan</a></article><article class="flex flex-col gap-4 rounded-card p-6 bg-surface"><h2>Empresa</h2><p class="text-3xl font-bold">$2.500.000</p><a href="#contacto" class="inline-block rounded-full bg-accent px-6 py-3 font-semibold text-bg transition hover:brightness-110 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white text-center ">Quiero este plan</a></article></div><footer id="contacto" class="mt-10 flex flex-col justify-between gap-3 bg-footer p-6 md:flex-row"><p>© 2026 Altura Cowork.</p><a href="#top">Volver arriba ↑</a></footer>
+</main>
+</body>
+</html>
