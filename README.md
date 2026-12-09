@@ -17,6 +17,7 @@ Material de estudio, creado con ayuda de IA, para repasar maquetación **sin Jav
     - [Formularios](#formularios)
     - [Animaciones](#animaciones)
     - [Variadas y más animaciones](#variadas-y-más-animaciones)
+  - [Vista previa](#vista-previa)
   - [Antes de reutilizar](#antes-de-reutilizar)
 
 ## Cómo usarlo
@@ -141,6 +142,93 @@ Los corchetes permiten valores propios: `[perspective:1000px]`, `basis-[85%]`.
 | `37-boton-pulso` | Botón que late | `animate-ring` |
 | `38-skeleton-carga` | Marcador de carga | `animate-shine` |
 | `39-hamburguesa-a-x` | Icono que se transforma | `peer-checked:rotate-45` |
+
+## Vista previa
+
+Así se ve cada plantilla en escritorio (1280 × 800).
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="01-menu-movil/index.html"><img src="capturas/01-menu-movil.png" alt="Captura de la plantilla 01-menu-movil" width="100%"></a><br><code>01-menu-movil</code></td>
+<td width="50%" align="center"><a href="02-hero-formulario/index.html"><img src="capturas/02-hero-formulario.png" alt="Captura de la plantilla 02-hero-formulario" width="100%"></a><br><code>02-hero-formulario</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="03-dos-columnas-tarjetas/index.html"><img src="capturas/03-dos-columnas-tarjetas.png" alt="Captura de la plantilla 03-dos-columnas-tarjetas" width="100%"></a><br><code>03-dos-columnas-tarjetas</code></td>
+<td width="50%" align="center"><a href="04-faq-boletin/index.html"><img src="capturas/04-faq-boletin.png" alt="Captura de la plantilla 04-faq-boletin" width="100%"></a><br><code>04-faq-boletin</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="05-carrusel/index.html"><img src="capturas/05-carrusel.png" alt="Captura de la plantilla 05-carrusel" width="100%"></a><br><code>05-carrusel</code></td>
+<td width="50%" align="center"><a href="06-precios-footer/index.html"><img src="capturas/06-precios-footer.png" alt="Captura de la plantilla 06-precios-footer" width="100%"></a><br><code>06-precios-footer</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="07-tarjeta-producto/index.html"><img src="capturas/07-tarjeta-producto.png" alt="Captura de la plantilla 07-tarjeta-producto" width="100%"></a><br><code>07-tarjeta-producto</code></td>
+<td width="50%" align="center"><a href="08-receta-tabla/index.html"><img src="capturas/08-receta-tabla.png" alt="Captura de la plantilla 08-receta-tabla" width="100%"></a><br><code>08-receta-tabla</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="09-bento-grid/index.html"><img src="capturas/09-bento-grid.png" alt="Captura de la plantilla 09-bento-grid" width="100%"></a><br><code>09-bento-grid</code></td>
+<td width="50%" align="center"><a href="10-registro-validacion/index.html"><img src="capturas/10-registro-validacion.png" alt="Captura de la plantilla 10-registro-validacion" width="100%"></a><br><code>10-registro-validacion</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="11-modal-target/index.html"><img src="capturas/11-modal-target.png" alt="Captura de la plantilla 11-modal-target" width="100%"></a><br><code>11-modal-target</code></td>
+<td width="50%" align="center"><a href="12-pestanas-radio/index.html"><img src="capturas/12-pestanas-radio.png" alt="Captura de la plantilla 12-pestanas-radio" width="100%"></a><br><code>12-pestanas-radio</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="13-dashboard-areas/index.html"><img src="capturas/13-dashboard-areas.png" alt="Captura de la plantilla 13-dashboard-areas" width="100%"></a><br><code>13-dashboard-areas</code></td>
+<td width="50%" align="center"><a href="14-carrusel-automatico/index.html"><img src="capturas/14-carrusel-automatico.png" alt="Captura de la plantilla 14-carrusel-automatico" width="100%"></a><br><code>14-carrusel-automatico</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="15-cinta-infinita/index.html"><img src="capturas/15-cinta-infinita.png" alt="Captura de la plantilla 15-cinta-infinita" width="100%"></a><br><code>15-cinta-infinita</code></td>
+<td width="50%" align="center"><a href="16-entrada-y-loader/index.html"><img src="capturas/16-entrada-y-loader.png" alt="Captura de la plantilla 16-entrada-y-loader" width="100%"></a><br><code>16-entrada-y-loader</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="17-tarjeta-giratoria/index.html"><img src="capturas/17-tarjeta-giratoria.png" alt="Captura de la plantilla 17-tarjeta-giratoria" width="100%"></a><br><code>17-tarjeta-giratoria</code></td>
+<td width="50%" align="center"><a href="18-menu-hamburguesa-checkbox/index.html"><img src="capturas/18-menu-hamburguesa-checkbox.png" alt="Captura de la plantilla 18-menu-hamburguesa-checkbox" width="100%"></a><br><code>18-menu-hamburguesa-checkbox</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="19-menu-desplegable/index.html"><img src="capturas/19-menu-desplegable.png" alt="Captura de la plantilla 19-menu-desplegable" width="100%"></a><br><code>19-menu-desplegable</code></td>
+<td width="50%" align="center"><a href="20-menu-lateral/index.html"><img src="capturas/20-menu-lateral.png" alt="Captura de la plantilla 20-menu-lateral" width="100%"></a><br><code>20-menu-lateral</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="21-barra-inferior/index.html"><img src="capturas/21-barra-inferior.png" alt="Captura de la plantilla 21-barra-inferior" width="100%"></a><br><code>21-barra-inferior</code></td>
+<td width="50%" align="center"><a href="22-grid-autoajustable/index.html"><img src="capturas/22-grid-autoajustable.png" alt="Captura de la plantilla 22-grid-autoajustable" width="100%"></a><br><code>22-grid-autoajustable</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="23-footer-sticky/index.html"><img src="capturas/23-footer-sticky.png" alt="Captura de la plantilla 23-footer-sticky" width="100%"></a><br><code>23-footer-sticky</code></td>
+<td width="50%" align="center"><a href="24-etiqueta-flotante/index.html"><img src="capturas/24-etiqueta-flotante.png" alt="Captura de la plantilla 24-etiqueta-flotante" width="100%"></a><br><code>24-etiqueta-flotante</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="25-galeria-overlay/index.html"><img src="capturas/25-galeria-overlay.png" alt="Captura de la plantilla 25-galeria-overlay" width="100%"></a><br><code>25-galeria-overlay</code></td>
+<td width="50%" align="center"><a href="26-linea-de-tiempo/index.html"><img src="capturas/26-linea-de-tiempo.png" alt="Captura de la plantilla 26-linea-de-tiempo" width="100%"></a><br><code>26-linea-de-tiempo</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="27-tema-claro-oscuro/index.html"><img src="capturas/27-tema-claro-oscuro.png" alt="Captura de la plantilla 27-tema-claro-oscuro" width="100%"></a><br><code>27-tema-claro-oscuro</code></td>
+<td width="50%" align="center"><a href="28-hero-dividido/index.html"><img src="capturas/28-hero-dividido.png" alt="Captura de la plantilla 28-hero-dividido" width="100%"></a><br><code>28-hero-dividido</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="29-estadisticas-progreso/index.html"><img src="capturas/29-estadisticas-progreso.png" alt="Captura de la plantilla 29-estadisticas-progreso" width="100%"></a><br><code>29-estadisticas-progreso</code></td>
+<td width="50%" align="center"><a href="30-miga-y-paginacion/index.html"><img src="capturas/30-miga-y-paginacion.png" alt="Captura de la plantilla 30-miga-y-paginacion" width="100%"></a><br><code>30-miga-y-paginacion</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="31-botones-estados/index.html"><img src="capturas/31-botones-estados.png" alt="Captura de la plantilla 31-botones-estados" width="100%"></a><br><code>31-botones-estados</code></td>
+<td width="50%" align="center"><a href="32-opiniones-figure/index.html"><img src="capturas/32-opiniones-figure.png" alt="Captura de la plantilla 32-opiniones-figure" width="100%"></a><br><code>32-opiniones-figure</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="33-scroll-suave-header/index.html"><img src="capturas/33-scroll-suave-header.png" alt="Captura de la plantilla 33-scroll-suave-header" width="100%"></a><br><code>33-scroll-suave-header</code></td>
+<td width="50%" align="center"><a href="34-acordeon-exclusivo/index.html"><img src="capturas/34-acordeon-exclusivo.png" alt="Captura de la plantilla 34-acordeon-exclusivo" width="100%"></a><br><code>34-acordeon-exclusivo</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="35-aparecer-con-scroll/index.html"><img src="capturas/35-aparecer-con-scroll.png" alt="Captura de la plantilla 35-aparecer-con-scroll" width="100%"></a><br><code>35-aparecer-con-scroll</code></td>
+<td width="50%" align="center"><a href="36-maquina-de-escribir/index.html"><img src="capturas/36-maquina-de-escribir.png" alt="Captura de la plantilla 36-maquina-de-escribir" width="100%"></a><br><code>36-maquina-de-escribir</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="37-boton-pulso/index.html"><img src="capturas/37-boton-pulso.png" alt="Captura de la plantilla 37-boton-pulso" width="100%"></a><br><code>37-boton-pulso</code></td>
+<td width="50%" align="center"><a href="38-skeleton-carga/index.html"><img src="capturas/38-skeleton-carga.png" alt="Captura de la plantilla 38-skeleton-carga" width="100%"></a><br><code>38-skeleton-carga</code></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="39-hamburguesa-a-x/index.html"><img src="capturas/39-hamburguesa-a-x.png" alt="Captura de la plantilla 39-hamburguesa-a-x" width="100%"></a><br><code>39-hamburguesa-a-x</code></td>
+<td width="50%" align="center"><a href="40-carrusel-opiniones-infinito/index.html"><img src="capturas/40-carrusel-opiniones-infinito.png" alt="Captura de la plantilla 40-carrusel-opiniones-infinito" width="100%"></a><br><code>40-carrusel-opiniones-infinito</code></td>
+</tr>
+</table>
 
 ## Antes de reutilizar
 
