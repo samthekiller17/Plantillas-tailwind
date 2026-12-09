@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>carrusel-opiniones-infinito</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{
+colors:{bg:'#0F1720',surface:'#1A2535',footer:'#131D2A',accent:'#FFB347',muted:'#94A3B8',error:'#FF6B6B'},
+borderRadius:{card:'20px'},
+backgroundImage:{hero:'radial-gradient(circle at 50% 0,rgb(255 179 71/.25),transparent 60%),repeating-linear-gradient(135deg,transparent 0 40px,rgb(255 255 255/.04) 40px 41px)'},
+keyframes:{slide:{'0%,25%,100%':{transform:'translateX(0)'},'33%,58%':{transform:'translateX(-100%)'},'66%,91%':{transform:'translateX(-200%)'}},marquee:{to:{transform:'translateX(-100%)'}},fadeUp:{from:{opacity:'0',transform:'translateY(24px)'}}},
+animation:{slide:'slide 12s ease-in-out infinite',marquee:'marquee 10s linear infinite','fade-up':'fadeUp .8s ease both'}}}}
+</script>
+</head>
+<body class="min-h-screen bg-bg p-4 text-white">
+<main class="mx-auto max-w-5xl">
+<h1 class="mb-4 text-3xl font-bold">Lo que dice nuestra comunidad</h1><div class="group mx-auto flex max-w-4xl overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)] motion-reduce:overflow-x-auto"><div class="flex shrink-0 gap-4 pr-4 animate-marquee [animation-duration:18s] group-hover:[animation-play-state:paused] motion-reduce:animate-none"><article class="rounded-card p-5 bg-accent text-bg w-72 max-w-[75vw] shrink-0"><figure><figcaption class="mb-3 font-bold">Laura Mejía</figcaption><blockquote>“Desde que trabajo en Altura soy el doble de productiva. Y el café es buenísimo.”</blockquote></figure></article><article class="rounded-card p-5 bg-surface w-72 max-w-[75vw] shrink-0"><figure><figcaption class="mb-3 font-bold">Andrés Cardona</figcaption><blockquote>“Pasamos de tres a doce personas sin cambiar de oficina. Crecieron con nosotros.”</blockquote></figure></article><article class="rounded-card p-5 bg-surface w-72 max-w-[75vw] shrink-0"><figure><figcaption class="mb-3 font-bold">Sofía Rendón</figcaption><blockquote>“Encontré una comunidad increíble. Ya no trabajo sola desde la casa.”</blockquote></figure></article></div><div aria-hidden="true" class="flex shrink-0 gap-4 pr-4 animate-marquee [animation-duration:18s] group-hover:[animation-play-state:paused] motion-reduce:animate-none motion-reduce:hidden"><article class="rounded-card p-5 bg-accent text-bg w-72 max-w-[75vw] shrink-0"><figure><figcaption class="mb-3 font-bold">Laura Mejía</figcaption><blockquote>“Desde que trabajo en Altura soy el doble de productiva. Y el café es buenísimo.”</blockquote></figure></article><article class="rounded-card p-5 bg-surface w-72 max-w-[75vw] shrink-0"><figure><figcaption class="mb-3 font-bold">Andrés Cardona</figcaption><blockquote>“Pasamos de tres a doce personas sin cambiar de oficina. Crecieron con nosotros.”</blockquote></figure></article><article class="rounded-card p-5 bg-surface w-72 max-w-[75vw] shrink-0"><figure><figcaption class="mb-3 font-bold">Sofía Rendón</figcaption><blockquote>“Encontré una comunidad increíble. Ya no trabajo sola desde la casa.”</blockquote></figure></article></div></div>
+</main>
+</body>
+</html>

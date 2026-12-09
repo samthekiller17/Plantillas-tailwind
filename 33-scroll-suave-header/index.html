@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>scroll-suave-header</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{
+colors:{bg:'#0F1720',surface:'#1A2535',footer:'#131D2A',accent:'#FFB347',muted:'#94A3B8',error:'#FF6B6B'},
+borderRadius:{card:'20px'},
+backgroundImage:{hero:'radial-gradient(circle at 50% 0,rgb(255 179 71/.25),transparent 60%),repeating-linear-gradient(135deg,transparent 0 40px,rgb(255 255 255/.04) 40px 41px)'},
+keyframes:{slide:{'0%,25%,100%':{transform:'translateX(0)'},'33%,58%':{transform:'translateX(-100%)'},'66%,91%':{transform:'translateX(-200%)'}},marquee:{to:{transform:'translateX(-100%)'}},fadeUp:{from:{opacity:'0',transform:'translateY(24px)'}}},
+animation:{slide:'slide 12s ease-in-out infinite',marquee:'marquee 10s linear infinite','fade-up':'fadeUp .8s ease both'}}}}
+</script>
+</head>
+<body class="min-h-screen bg-bg p-4 text-white">
+<main class="mx-auto max-w-5xl">
+<header class="sticky top-0 bg-surface"><nav aria-label="Principal"><a class="inline-block p-3" href="#uno">Uno</a><a class="inline-block p-3" href="#dos">Dos</a></nav></header><section id="uno" class="min-h-screen scroll-mt-16"><h1 class="text-3xl">Uno</h1></section><section id="dos" class="min-h-screen scroll-mt-16"><h2 class="text-2xl">Dos</h2></section>
+</main>
+</body>
+</html>

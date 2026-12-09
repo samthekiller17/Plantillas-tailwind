@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>galeria-overlay</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{
+colors:{bg:'#0F1720',surface:'#1A2535',footer:'#131D2A',accent:'#FFB347',muted:'#94A3B8',error:'#FF6B6B'},
+borderRadius:{card:'20px'},
+backgroundImage:{hero:'radial-gradient(circle at 50% 0,rgb(255 179 71/.25),transparent 60%),repeating-linear-gradient(135deg,transparent 0 40px,rgb(255 255 255/.04) 40px 41px)'},
+keyframes:{reveal:{from:{opacity:'0',transform:'translateY(40px)'}},typing:{from:{width:'0'}},ring:{'0%':{boxShadow:'0 0 0 0 #FFB347AA'},'100%':{boxShadow:'0 0 0 20px #FFB34700'}},shine:{from:{backgroundPosition:'200% 0'},to:{backgroundPosition:'0 0'}},slide:{'0%,25%,100%':{transform:'translateX(0)'},'33%,58%':{transform:'translateX(-100%)'},'66%,91%':{transform:'translateX(-200%)'}},marquee:{to:{transform:'translateX(-100%)'}},fadeUp:{from:{opacity:'0',transform:'translateY(24px)'}}},
+animation:{typing:'typing 3s steps(15) both',ring:'ring 1.5s 3',shine:'shine 1.5s linear infinite',slide:'slide 12s ease-in-out infinite',marquee:'marquee 10s linear infinite','fade-up':'fadeUp .8s ease both'}}}}
+</script>
+</head>
+<body class="min-h-screen bg-bg p-4 text-white">
+<main class="mx-auto max-w-5xl">
+<h1 class="mb-4 text-3xl font-bold">Galería</h1><div class="grid grid-cols-2 gap-4 md:grid-cols-4"><figure tabindex="0" class="group relative overflow-hidden rounded-card"><div role="img" aria-label="Foto 1" class="aspect-square bg-gradient-to-br from-accent to-indigo-700 transition group-hover:scale-110 group-focus:scale-110"></div><figcaption class="absolute inset-x-0 bottom-0 translate-y-full bg-black/70 p-3 transition group-hover:translate-y-0 group-focus:translate-y-0 [@media(hover:none)]:translate-y-0">Proyecto 1</figcaption></figure><figure tabindex="0" class="group relative overflow-hidden rounded-card"><div role="img" aria-label="Foto 2" class="aspect-square bg-gradient-to-br from-accent to-indigo-700 transition group-hover:scale-110 group-focus:scale-110"></div><figcaption class="absolute inset-x-0 bottom-0 translate-y-full bg-black/70 p-3 transition group-hover:translate-y-0 group-focus:translate-y-0 [@media(hover:none)]:translate-y-0">Proyecto 2</figcaption></figure><figure tabindex="0" class="group relative overflow-hidden rounded-card"><div role="img" aria-label="Foto 3" class="aspect-square bg-gradient-to-br from-accent to-indigo-700 transition group-hover:scale-110 group-focus:scale-110"></div><figcaption class="absolute inset-x-0 bottom-0 translate-y-full bg-black/70 p-3 transition group-hover:translate-y-0 group-focus:translate-y-0 [@media(hover:none)]:translate-y-0">Proyecto 3</figcaption></figure><figure tabindex="0" class="group relative overflow-hidden rounded-card"><div role="img" aria-label="Foto 4" class="aspect-square bg-gradient-to-br from-accent to-indigo-700 transition group-hover:scale-110 group-focus:scale-110"></div><figcaption class="absolute inset-x-0 bottom-0 translate-y-full bg-black/70 p-3 transition group-hover:translate-y-0 group-focus:translate-y-0 [@media(hover:none)]:translate-y-0">Proyecto 4</figcaption></figure></div>
+</main>
+</body>
+</html>
